@@ -13,12 +13,6 @@ I'm a people manager, developer, cloud enthusiast, and automation fan. Here you'
 
 ---
 
-## 📈 GitHub Stats
-
-![cstankaitis's GitHub stats](https://github-readme-stats.vercel.app/api?username=cstankaitis&show_icons=true&theme=radical)
-
----
-
 ## 🌐 Connect
 
 - [LinkedIn](https://www.linkedin.com/in/stankaitis/)
